@@ -5,6 +5,11 @@ authors = []
 telemetry = true
 cache_dir = './.cache'
 requirements = []
+[contracts.booking-management]
+path = 'contracts/booking-management.clar'
+clarity_version = 2
+epoch = 2.5
+
 [contracts.treatment-scheduling]
 path = 'contracts/treatment-scheduling.clar'
 clarity_version = 2
